@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Photo Vault: Gallery Lock</title>
+<style>
+  :root {
+    --text: #1c1c1e;
+    --muted: #6b6b70;
+    --bg: #ffffff;
+    --rule: #e2e2e6;
+    --accent: #f5f5f7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --text: #ececf0;
+      --muted: #a0a0a8;
+      --bg: #141416;
+      --rule: #2e2e33;
+      --accent: #1e1e21;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+  }
+  .wrap {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem 4rem;
+  }
+  h1 {
+    font-size: 1.85rem;
+    line-height: 1.25;
+    margin: 0 0 .35rem;
+  }
+  h2 {
+    font-size: 1.15rem;
+    line-height: 1.4;
+    margin: 2.2rem 0 .5rem;
+    padding-top: 1.3rem;
+    border-top: 1px solid var(--rule);
+  }
+  p, li { margin: 0 0 .9rem; }
+  ul, ol { padding-left: 1.3rem; }
+  li { margin-bottom: .5rem; }
+  .meta {
+    color: var(--muted);
+    font-size: .95rem;
+    margin-bottom: 1.8rem;
+  }
+  .contact {
+    background: var(--accent);
+    border-radius: 8px;
+    padding: 1.1rem 1.2rem .3rem;
+    margin: 1.6rem 0 .5rem;
+  }
+  .callout {
+    background: var(--accent);
+    border-left: 3px solid var(--muted);
+    padding: 1rem 1.1rem .25rem;
+    border-radius: 6px;
+    margin: 1.2rem 0;
+  }
+  a { color: inherit; }
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.4rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: .92rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Support</h1>
+  <p class="meta">Photo Vault: Gallery Lock &middot; Last updated 14 September 2026</p>
+
+  <p>Photo Vault: Gallery Lock keeps photos and videos in a private, locked vault on your iPhone. It works offline, has no account, and never uploads anything.</p>
+
+  <p>If something isn't working or you have a question, the answers below cover the most common ones. If yours isn't here, email me — it's a one-person app and I read every message.</p>
+
+  <div class="contact">
+    <p><strong>Email:</strong> <a href="mailto:tamsnir@gmail.com">tamsnir@gmail.com</a></p>
+    <p>It helps if you mention your iPhone model and iOS version, and what you were doing when the problem happened. Please don't send screenshots of anything private.</p>
+  </div>
+
+  <h2>How do I add photos and videos to the vault?</h2>
+
+  <p>Open the app, unlock it, and tap the add button. Apple's system photo picker appears — select the items you want and confirm. They are copied into the vault.</p>
+
+  <p>You don't need to grant photo library permission for this. The picker runs outside the app, so the app only receives the items you specifically chose and never gets access to the rest of your library.</p>
+
+  <h2>Importing copies the photos. How do I delete the originals from Photos?</h2>
+
+  <p>After an import, the app offers to delete the original copies for you. Choosing this asks for full photo library access, because iOS only lets an app delete library items with your permission — and iOS will show its own confirmation before anything is removed. If you'd rather not grant that, you can delete the originals yourself in the Photos app; the vault copies are unaffected either way.</p>
+
+  <div class="callout">
+    <p><strong>Important: deleted isn't gone yet.</strong> When photos are deleted from your library, iOS moves them to <strong>Photos &rsaquo; Albums &rsaquo; Recently Deleted</strong>, where they stay for <strong>30 days</strong> and are still viewable by anyone who opens the Photos app.</p>
+    <p>To finish the job, open Photos, go to Albums &rsaquo; Recently Deleted, and delete the items from there too. This album is part of iOS, not the app, so only you can empty it.</p>
+  </div>
+
+  <h2>What happens if I forget my passcode?</h2>
+
+  <p>Please read this before it matters: <strong>a forgotten passcode cannot be recovered.</strong></p>
+
+  <p>The app has no account and no server. Your 4-digit passcode is stored only as a salted hash in the Keychain on your iPhone — there is no copy of it anywhere else, no reset email, and no master key. If you forget it and don't have Face ID or Touch ID enrolled for the vault, nobody can open the vault, including me. I have no way around it, so please don't email asking for a reset — I genuinely cannot help.</p>
+
+  <p>Two things that prevent this: pick a passcode you'll actually remember, and keep Face ID or Touch ID enabled so you have a second way in.</p>
+
+  <h2>I already paid. How do I restore my purchase?</h2>
+
+  <p>Open the app's paywall or Settings screen and tap <strong>Restore Purchases</strong>. Make sure you're signed in to the same Apple Account you originally purchased with — purchases are tied to the Apple Account, not to the device.</p>
+
+  <p>If the restore doesn't find anything, check Settings &rsaquo; your name &rsaquo; Media &amp; Purchases to confirm which account you're signed in with, then try again. Still stuck? Email me.</p>
+
+  <h2>How do I cancel my subscription or free trial?</h2>
+
+  <p>Subscriptions are managed by Apple, so cancelling happens in iOS Settings rather than inside the app:</p>
+
+  <ol>
+    <li>Open <strong>Settings</strong> on your iPhone.</li>
+    <li>Tap your name at the top, then <strong>Subscriptions</strong>.</li>
+    <li>Tap <strong>Photo Vault</strong>, then <strong>Cancel Subscription</strong>.</li>
+  </ol>
+
+  <p>To avoid being charged for a free trial, cancel at least 24 hours before it ends. You keep access until the end of the period you already paid for. Deleting the app does <em>not</em> cancel a subscription. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> — I can't issue them myself.</p>
+
+  <p>The lifetime purchase is a one-time payment, so there is nothing to cancel.</p>
+
+  <h2>Are my photos uploaded anywhere?</h2>
+
+  <p>No. There is no server, no backend, and no account. Your photos and videos are copied into the app's private storage on your iPhone, protected by iOS encryption, and they never leave the device through the app. The app contains no analytics, no tracking and no third-party code of any kind.</p>
+
+  <p>One thing worth knowing: vault contents <em>are</em> included in your own iPhone backups, to iCloud or your computer. That's intentional, so you don't lose your vault when you get a new phone. Those backups are yours — I have no access to them. See the <a href="privacy.html">Privacy Policy</a> for the details.</p>
+
+  <h2>Anything else</h2>
+
+  <p>Bug reports, feature ideas and questions are all welcome: <a href="mailto:tamsnir@gmail.com">tamsnir@gmail.com</a>. I usually reply within a few days.</p>
+
+  <footer>
+    <p>Photo Vault: Gallery Lock &middot; Snir Tam &middot; <a href="privacy.html">Privacy Policy</a></p>
+  </footer>
+
+</div>
+</body>
+</html>

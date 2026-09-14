@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Photo Vault: Gallery Lock</title>
+<style>
+  :root {
+    --text: #1c1c1e;
+    --muted: #6b6b70;
+    --bg: #ffffff;
+    --rule: #e2e2e6;
+    --accent: #f5f5f7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --text: #ececf0;
+      --muted: #a0a0a8;
+      --bg: #141416;
+      --rule: #2e2e33;
+      --accent: #1e1e21;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+  }
+  .wrap {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem 4rem;
+  }
+  h1 {
+    font-size: 1.85rem;
+    line-height: 1.25;
+    margin: 0 0 .35rem;
+  }
+  h2 {
+    font-size: 1.2rem;
+    line-height: 1.35;
+    margin: 2.4rem 0 .6rem;
+    padding-top: 1.4rem;
+    border-top: 1px solid var(--rule);
+  }
+  h3 {
+    font-size: 1.02rem;
+    margin: 1.5rem 0 .4rem;
+  }
+  p, li { margin: 0 0 .9rem; }
+  ul { padding-left: 1.3rem; }
+  li { margin-bottom: .55rem; }
+  .meta {
+    color: var(--muted);
+    font-size: .95rem;
+    margin-bottom: 2rem;
+  }
+  .callout {
+    background: var(--accent);
+    border-left: 3px solid var(--muted);
+    padding: 1rem 1.1rem .25rem;
+    border-radius: 6px;
+    margin: 1.4rem 0;
+  }
+  a { color: inherit; }
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.4rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: .92rem;
+  }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: .88em;
+    background: var(--accent);
+    padding: .1em .35em;
+    border-radius: 4px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Privacy Policy</h1>
+  <p class="meta">Photo Vault: Gallery Lock &middot; Last updated 14 September 2026</p>
+
+  <p>Photo Vault: Gallery Lock is an offline vault for photos and videos on your iPhone. It is made by an independent developer, Snir Tam.</p>
+
+  <p>The short version: <strong>the app has no server, no account and no login, and it never sends your photos, videos or any other personal information anywhere.</strong> Everything you put in the vault stays on your iPhone. There is nothing for us to see, because nothing ever reaches us.</p>
+
+  <h2>What we collect</h2>
+
+  <p>Nothing. There is no analytics, no tracking, no advertising identifier, no crash reporting, and no third-party SDKs of any kind in the app. Its App Store privacy label is &ldquo;Data Not Collected&rdquo;, and that is accurate.</p>
+
+  <p>We have no database of users, because there are no user accounts. We cannot identify you, contact you, or look at your vault, because the app never transmits anything to us.</p>
+
+  <h2>Where your photos and videos live</h2>
+
+  <p>Items you import are copied into the app's own private storage area on your iPhone. They are not uploaded, synced to a service of ours, or shared with anyone.</p>
+
+  <p>Those files are protected by iOS Data Protection at the <code>.completeFileProtection</code> level. In plain terms: iOS encrypts them with hardware-backed keys tied to your device passcode, and they are unreadable while your iPhone is locked. This is the same protection iOS uses for its own most sensitive data.</p>
+
+  <h2>Your vault passcode and Face ID</h2>
+
+  <p>You unlock the vault with Face ID or Touch ID, or with a 4-digit passcode you choose.</p>
+
+  <ul>
+    <li>Face ID and Touch ID are handled entirely by iOS. The app only ever receives a yes-or-no answer from the system. It never sees your face or fingerprint data, and neither does anyone else — that data never leaves the Secure Enclave on your device.</li>
+    <li>Your 4-digit passcode is <strong>never stored in plain text and never transmitted</strong>. Only a salted SHA-256 hash of it is saved, in the iOS Keychain on your device.</li>
+  </ul>
+
+  <div class="callout">
+    <h3>There is no password recovery — please read this</h3>
+    <p>Because there is no account and no server, there is no &ldquo;forgot passcode&rdquo; email, no reset link, and no support back door.</p>
+    <p>If you forget your passcode and you do not have Face ID or Touch ID enrolled for the vault, <strong>your vault cannot be opened by anyone — including the developer.</strong> Nobody holds a copy of your passcode or a master key. This is what makes the vault genuinely private, and it is also a real risk: choose a passcode you will remember, and keep biometric unlock turned on if you can.</p>
+  </div>
+
+  <h2>Permissions the app may ask for</h2>
+
+  <p>Every permission is optional. The app works with all of them denied, and it only asks at the moment the permission is actually needed — never up front just in case.</p>
+
+  <ul>
+    <li><strong>Importing photos needs no permission at all.</strong> Importing uses Apple's system photo picker, which runs outside the app. The app only receives the specific items you pick, and never gets to browse your library.</li>
+    <li><strong>Full photo library access (read and write)</strong> is requested only at the moment you choose to delete the original copies of photos you have already moved into the vault. iOS requires this access to delete items from your library on your behalf. If you say no, nothing else in the app stops working — the originals simply stay where they are, and you can delete them yourself in the Photos app.</li>
+    <li><strong>Add-only photo access</strong> is requested only when you export an item back out of the vault into Photos. It lets the app add that item and nothing more; it does not allow reading your library.</li>
+    <li><strong>Notifications</strong> are requested only after you start a free trial, and are used for a single reminder the day before the trial converts to a paid subscription. That is the only notification the app sends.</li>
+  </ul>
+
+  <h2>Purchases</h2>
+
+  <p>The app offers a yearly subscription with a 3-day free trial, and a one-time lifetime purchase. Purchases are handled entirely by Apple through the App Store.</p>
+
+  <p>The developer never sees your payment details, card number, or billing address — Apple does not share them with us. Apple's handling of that information is governed by <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. The app checks your purchase status locally through StoreKit, on your device.</p>
+
+  <h2>Backups</h2>
+
+  <p>Your vault contents <strong>are</strong> included in your own iPhone backups, whether you back up to iCloud or to a computer.</p>
+
+  <p>This is a deliberate choice. If the vault were excluded, people would lose everything in it the moment they upgraded to a new iPhone, which is far more likely to cause harm than the backup itself. Those backups are yours: they go to your own iCloud account or your own computer, never to us, and the developer has no access to them. iCloud backups are encrypted by Apple. A backup to a computer is encrypted only if you turn on &ldquo;Encrypt local backup&rdquo; in Finder or iTunes, so we recommend turning that on if you back up that way.</p>
+
+  <h2>Deleting your data</h2>
+
+  <p>Deleting the app from your iPhone permanently removes everything the vault stored on that device: the imported photos and videos, their thumbnails, and your stored passcode hash. Because none of it was ever sent anywhere, there is nothing else to delete and no request you need to send us.</p>
+
+  <p>You can also remove individual items inside the app at any time.</p>
+
+  <h2>Children</h2>
+
+  <p>The app is not directed at children under 13, and we do not knowingly collect information from them. Since the app collects no information from anyone, there is nothing for a child or a parent to request the deletion of.</p>
+
+  <h2>Changes to this policy</h2>
+
+  <p>If this policy changes, the updated version will be posted on this page with a new &ldquo;Last updated&rdquo; date. If the app ever started collecting data — it does not today — that change would be described here and in the App Store privacy label before it shipped.</p>
+
+  <h2>Contact</h2>
+
+  <p>Questions about this policy, or about the app: <a href="mailto:tamsnir@gmail.com">tamsnir@gmail.com</a>.</p>
+
+  <footer>
+    <p>Photo Vault: Gallery Lock &middot; Snir Tam &middot; <a href="support.html">Support</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
