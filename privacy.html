@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy — Photo Vault: Gallery Lock</title>
+<title>Privacy Policy — Nestra</title>
 <style>
   :root {
     --text: #1c1c1e;
@@ -88,9 +88,9 @@
 <div class="wrap">
 
   <h1>Privacy Policy</h1>
-  <p class="meta">Photo Vault: Gallery Lock &middot; Last updated 14 September 2026</p>
+  <p class="meta">Nestra &middot; Last updated 16 September 2026</p>
 
-  <p>Photo Vault: Gallery Lock is an offline vault for photos and videos on your iPhone. It is made by an independent developer, Snir Tam.</p>
+  <p>Nestra is an offline vault for photos and videos on your iPhone. It is made by an independent developer, Snir Tam.</p>
 
   <p>The short version: <strong>the app has no server, no account and no login, and it never sends your photos, videos or any other personal information anywhere.</strong> Everything you put in the vault stays on your iPhone. There is nothing for us to see, because nothing ever reaches us.</p>
 
@@ -100,11 +100,44 @@
 
   <p>We have no database of users, because there are no user accounts. We cannot identify you, contact you, or look at your vault, because the app never transmits anything to us.</p>
 
+  <p>The app does <em>derive</em> something new from your photos, on your iPhone, so that you can
+  search them &mdash; see <a href="#search">Searching your vault</a>. That is made on your device and
+  stays on your device. &ldquo;Collect&rdquo; on the App Store means sending data off the device to
+  us, and we still do not do that, because there is nowhere for it to go.</p>
+
   <h2>Where your photos and videos live</h2>
 
   <p>Items you import are copied into the app's own private storage area on your iPhone. They are not uploaded, synced to a service of ours, or shared with anyone.</p>
 
   <p>Those files are protected by iOS Data Protection at the <code>.completeFileProtection</code> level. In plain terms: iOS encrypts them with hardware-backed keys tied to your device passcode, and they are unreadable while your iPhone is locked. This is the same protection iOS uses for its own most sensitive data.</p>
+
+  <h2 id="search">Searching your vault</h2>
+
+  <p>The app can search what is inside your vault, and to do that it has to read it.</p>
+
+  <p>When you add a photo or a video, the app looks at it on your iPhone using Apple&rsquo;s Vision
+  framework &mdash; the same on-device technology the Photos app uses. Two things come out of it: a
+  short list of words for what appears to be in the picture (&ldquo;beach&rdquo;, &ldquo;document&rdquo;,
+  &ldquo;dog&rdquo;), and any text the picture itself contains. A receipt, a screenshot or a photo of a
+  letter will have its words read out of it.</p>
+
+  <p>Those words are saved in the app&rsquo;s own storage on your iPhone, next to the item they came
+  from, so that later you can type &ldquo;receipt&rdquo; and find it. This is the same promise as the
+  rest of the app rather than an exception to it: it happens on your device, offline, and none of it
+  is sent anywhere. There is no server to send it to, and the app makes no network request of any
+  kind other than the App Store purchase check.</p>
+
+  <p>Two things worth being straight about:</p>
+
+  <ul>
+    <li><strong>It is the words, kept as words.</strong> If you vault a bank statement, a
+    prescription or an ID, the app stores the text it read off that image, not only the image.</li>
+    <li><strong>Items in a password-protected album are still read</strong>, and are still kept out
+    of search results until you open that album.</li>
+  </ul>
+
+  <p>What was read out of an item is removed from the vault with that item. Delete the app and all
+  of it goes.</p>
 
   <h2>Your vault passcode and Face ID</h2>
 
@@ -146,7 +179,7 @@
 
   <h2>Deleting your data</h2>
 
-  <p>Deleting the app from your iPhone permanently removes everything the vault stored on that device: the imported photos and videos, their thumbnails, and your stored passcode hash. Because none of it was ever sent anywhere, there is nothing else to delete and no request you need to send us.</p>
+  <p>Deleting the app from your iPhone permanently removes everything the vault stored on that device: the imported photos and videos, their thumbnails, the words read out of them for search, and your stored passcode hash. Because none of it was ever sent anywhere, there is nothing else to delete and no request you need to send us.</p>
 
   <p>You can also remove individual items inside the app at any time.</p>
 
@@ -163,7 +196,7 @@
   <p>Questions about this policy, or about the app: <a href="mailto:tamsnir@gmail.com">tamsnir@gmail.com</a>.</p>
 
   <footer>
-    <p>Photo Vault: Gallery Lock &middot; Snir Tam &middot; <a href="support.html">Support</a></p>
+    <p>Nestra &middot; Snir Tam &middot; <a href="support.html">Support</a></p>
   </footer>
 
 </div>
