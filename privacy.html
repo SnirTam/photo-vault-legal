@@ -88,22 +88,32 @@
 <div class="wrap">
 
   <h1>Privacy Policy</h1>
-  <p class="meta">Nestra &middot; Last updated 16 September 2026</p>
+  <p class="meta">Nestra &middot; Last updated 11 December 2026</p>
 
   <p>Nestra is an offline vault for photos and videos on your iPhone. It is made by an independent developer, Snir Tam.</p>
 
-  <p>The short version: <strong>the app has no server, no account and no login, and it never sends your photos, videos or any other personal information anywhere.</strong> Everything you put in the vault stays on your iPhone. There is nothing for us to see, because nothing ever reaches us.</p>
+  <p>The short version: <strong>the app has no server, no account and no login, and it never sends your photos, videos, album names, search words or passcode anywhere.</strong> Everything you put in the vault stays on your iPhone. The only thing that leaves the device is purchase information, described below, so the developer can see which ads lead to purchases.</p>
 
-  <h2>What we collect</h2>
+  <h2 id="collect">What we collect</h2>
 
-  <p>Nothing. There is no analytics, no tracking, no advertising identifier, no crash reporting, and no third-party SDKs of any kind in the app. Its App Store privacy label is &ldquo;Data Not Collected&rdquo;, and that is accurate.</p>
+  <p>Nothing from your vault. The app has no analytics of how you use it, no tracking, no advertising identifier (IDFA), no crash reporting and no account.</p>
 
-  <p>We have no database of users, because there are no user accounts. We cannot identify you, contact you, or look at your vault, because the app never transmits anything to us.</p>
+  <p>There is one exception, and it is about purchases only. The app includes one third-party SDK, from <a href="https://www.revenuecat.com/privacy">RevenueCat</a>, which records App Store purchases so the developer can see revenue and which Apple App Store search ad, if any, a purchase came from. It sends RevenueCat:</p>
+
+  <ul>
+    <li><strong>Purchase history</strong>: which plan was bought or which trial was started, when, the price and currency, and renewals, cancellations and refunds reported by the App Store.</li>
+    <li><strong>Device identifiers</strong>: an anonymous app user ID that RevenueCat creates for this install, and the identifier iOS gives this developer&rsquo;s apps on your device (IDFV). Neither is your name, email, Apple Account or advertising identifier.</li>
+    <li><strong>Apple&rsquo;s ad attribution token</strong> (Apple&rsquo;s AdServices framework), which tells whether the app was installed from an Apple Search Ads ad and which campaign and keyword. This is Apple&rsquo;s own privacy-preserving attribution: it needs no tracking permission and does not use the advertising identifier.</li>
+    <li>Basic technical details needed to deliver that data, such as the app version, iOS version, device model, language, App Store country and IP address.</li>
+  </ul>
+
+  <p>None of this is used to track you across other companies&rsquo; apps or websites, it is not sold, and it is not combined with any other data about you. RevenueCat processes it on the developer&rsquo;s behalf under <a href="https://www.revenuecat.com/privacy">its privacy policy</a>. It never includes your photos, videos, album names, the words read out of your photos, or your passcode &mdash; the SDK has no access to any of those.</p>
+
+  <p>We have no user accounts. We cannot contact you or look at your vault, because nothing in it is ever transmitted.</p>
 
   <p>The app does <em>derive</em> something new from your photos, on your iPhone, so that you can
   search them &mdash; see <a href="#search">Searching your vault</a>. That is made on your device and
-  stays on your device. &ldquo;Collect&rdquo; on the App Store means sending data off the device to
-  us, and we still do not do that, because there is nowhere for it to go.</p>
+  stays on your device and is never sent anywhere, including to RevenueCat.</p>
 
   <h2>Where your photos and videos live</h2>
 
@@ -124,8 +134,9 @@
   <p>Those words are saved in the app&rsquo;s own storage on your iPhone, next to the item they came
   from, so that later you can type &ldquo;receipt&rdquo; and find it. This is the same promise as the
   rest of the app rather than an exception to it: it happens on your device, offline, and none of it
-  is sent anywhere. There is no server to send it to, and the app makes no network request of any
-  kind other than the App Store purchase check.</p>
+  is sent anywhere. The app&rsquo;s only network requests are the App Store purchase check and the
+  purchase records described in <a href="#collect">What we collect</a>; neither contains anything from
+  your vault.</p>
 
   <p>Two things worth being straight about:</p>
 
@@ -169,7 +180,7 @@
 
   <p>The app offers a yearly subscription with a 3-day free trial, and a one-time lifetime purchase. Purchases are handled entirely by Apple through the App Store.</p>
 
-  <p>The developer never sees your payment details, card number, or billing address — Apple does not share them with us. Apple's handling of that information is governed by <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. The app checks your purchase status locally through StoreKit, on your device.</p>
+  <p>The developer never sees your payment details, card number, or billing address — Apple does not share them with us. Apple's handling of that information is governed by <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. The app checks your purchase status through StoreKit, on your device. A record of the purchase itself (not your payment details) is also sent to RevenueCat, as described in <a href="#collect">What we collect</a>.</p>
 
   <h2>Backups</h2>
 
@@ -179,17 +190,17 @@
 
   <h2>Deleting your data</h2>
 
-  <p>Deleting the app from your iPhone permanently removes everything the vault stored on that device: the imported photos and videos, their thumbnails, the words read out of them for search, and your stored passcode hash. Because none of it was ever sent anywhere, there is nothing else to delete and no request you need to send us.</p>
+  <p>Deleting the app from your iPhone permanently removes everything the vault stored on that device: the imported photos and videos, their thumbnails, the words read out of them for search, and your stored passcode hash. None of it was ever sent anywhere. The only data held elsewhere is the purchase record kept by RevenueCat, which is linked to a random install ID and not to your name or email. To have it deleted, email us from the address below with the date of your purchase or your App Store order ID, and we will delete it.</p>
 
   <p>You can also remove individual items inside the app at any time.</p>
 
   <h2>Children</h2>
 
-  <p>The app is not directed at children under 13, and we do not knowingly collect information from them. Since the app collects no information from anyone, there is nothing for a child or a parent to request the deletion of.</p>
+  <p>The app is not directed at children under 13, and we do not knowingly collect information from them. The only data the app sends is the purchase record described above; a parent can ask us to delete it using the contact address below.</p>
 
   <h2>Changes to this policy</h2>
 
-  <p>If this policy changes, the updated version will be posted on this page with a new &ldquo;Last updated&rdquo; date. If the app ever started collecting data — it does not today — that change would be described here and in the App Store privacy label before it shipped.</p>
+  <p>If this policy changes, the updated version will be posted on this page with a new &ldquo;Last updated&rdquo; date. If the app ever started collecting anything beyond the purchase records described above, that change would be described here and in the App Store privacy label before it shipped.</p>
 
   <h2>Contact</h2>
 
